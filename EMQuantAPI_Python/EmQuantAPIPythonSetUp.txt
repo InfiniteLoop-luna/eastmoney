@@ -1,0 +1,1 @@
+[Em_Info][2026-02-24 18:10:48]:install success! python:C:\Program Files\Python312\python.exe path:C:\Users\lijing\Downloads\EMQuantAPI_Python\EMQuantAPI_Python\python3
